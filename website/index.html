@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Leave Management Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Employee Leave Management Portal</h1>
+
+        <!-- Leave Request Form -->
+        <div class="form-section">
+
+            <h2>Apply Leave</h2>
+
+            <form id="leaveForm">
+
+                <input
+                    type="text"
+                    id="employeeName"
+                    placeholder="Employee Name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="employeeId"
+                    placeholder="Employee ID"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="department"
+                    placeholder="Department"
+                    required
+                >
+
+                <select id="leaveType" required>
+                    <option value="">Select Leave Type</option>
+                    <option value="Sick Leave">Sick Leave</option>
+                    <option value="Casual Leave">Casual Leave</option>
+                    <option value="Earned Leave">Earned Leave</option>
+                </select>
+
+                <label>Start Date</label>
+                <input
+                    type="date"
+                    id="startDate"
+                    required
+                >
+
+                <label>End Date</label>
+                <input
+                    type="date"
+                    id="endDate"
+                    required
+                >
+
+                <textarea
+                    id="reason"
+                    placeholder="Reason"
+                    rows="4"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Submit Leave Request
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Leave Summary -->
+        <div class="summary-section">
+
+            <h2>Leave Summary</h2>
+
+            <div id="summary">
+                <p>Total Requests: <span id="totalCount">0</span></p>
+                <p>Pending: <span id="pendingCount">0</span></p>
+                <p>Approved: <span id="approvedCount">0</span></p>
+                <p>Rejected: <span id="rejectedCount">0</span></p>
+            </div>
+
+        </div>
+
+        <!-- Dashboard -->
+        <div class="dashboard-section">
+
+            <h2>Leave Dashboard</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Leave ID</th>
+                        <th>Name</th>
+                        <th>Employee ID</th>
+                        <th>Department</th>
+                        <th>Leave Type</th>
+                        <th>Start Date</th>
+                        <th>End Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="leaveTableBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
